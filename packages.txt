@@ -8,17 +8,22 @@
 # LuCI 中文
 luci-i18n-base-zh-cn
 luci-i18n-firewall-zh-cn
+luci-compat
 
 # EasyTier（来自 EasyTier/luci-app-easytier 发布页）
 easytier-noweb
 luci-app-easytier
 luci-i18n-easytier-zh-cn
+kmod-tun
+curl
+unzip
 
 # DDNS
 luci-app-ddns
 luci-i18n-ddns-zh-cn
 ddns-scripts-cloudflare
 ddns-scripts-dnspod
+ddns-scripts-dnspod-v3
 ddns-scripts-aliyun
 
 # 网络唤醒
@@ -32,10 +37,12 @@ luci-i18n-watchcat-zh-cn
 # UPnP
 luci-app-upnp
 luci-i18n-upnp-zh-cn
+miniupnpd-nftables
 
 # 网页终端
 luci-app-ttyd
 luci-i18n-ttyd-zh-cn
+openssh-sftp-server
 
 # 定时重启
 luci-app-autoreboot
