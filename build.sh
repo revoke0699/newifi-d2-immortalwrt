@@ -26,7 +26,7 @@ cp et/easytier-noweb-*.apk et/luci-app-easytier-*.apk et/luci-i18n-easytier-zh-c
 PACKAGES="$(grep -vE '^\s*(#|$)' "$ROOT/packages.txt" | tr '\n' ' ')"
 
 cd "$IB_NAME"
-make image PROFILE="$PROFILE" PACKAGES="$PACKAGES" FILES="$ROOT/files" ROOTFS_PARTSIZE=
+make image PROFILE="$PROFILE" PACKAGES="$PACKAGES" FILES="$ROOT/files"
 
 mkdir -p "$ROOT/out"
 cp bin/targets/${TARGET}/*${PROFILE}*sysupgrade.bin bin/targets/${TARGET}/*${PROFILE}*.manifest "$ROOT/out/"
